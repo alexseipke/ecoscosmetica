@@ -1,0 +1,17 @@
+{
+  "name": "ecos-cosmetica-store",
+  "version": "1.0.0",
+  "description": "Loja online monoproducto Ecos Cosmética Ecológica (Portugal) com Stripe Checkout (MB WAY, Cartões, Apple Pay, Google Pay)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "stripe": "^17.7.0"
+  }
+}

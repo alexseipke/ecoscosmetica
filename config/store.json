@@ -1,0 +1,189 @@
+{
+  "brand": {
+    "name": "Ecos — Cosmética Ecológica",
+    "domain": "ecoscosmetica.com",
+    "email": "ola@ecoscosmetica.com",
+    "whatsapp": "",
+    "country": "PT",
+    "currency": "eur",
+    "currencySymbol": "€"
+  },
+  "shipping": {
+    "allowedCountries": ["PT"],
+    "standardCents": 390,
+    "freeThresholdCents": 4500,
+    "deliveryEstimatePt": "24–48h úteis (Portugal Continental)",
+    "deliveryEstimateEs": "24–48h laborables (Portugal Continental)"
+  },
+  "products": [
+    {
+      "id": "creme-facial",
+      "active": true,
+      "featured": true,
+      "status": "available",
+      "categoryPt": "Rosto",
+      "categoryEs": "Rostro",
+      "pillPt": "Pele normal a seca · 50 ml",
+      "pillEs": "Piel normal a seca · 50 ml",
+      "namePt": "Creme Facial",
+      "nameEs": "Crema Facial",
+      "taglinePt": "Nutrição e cuidado diário para a sua pele",
+      "taglineEs": "Nutrición y cuidado diario para tu piel",
+      "descriptionPt": "Formulado com Óleo de Amêndoas Doces, Ureia e Coenzima Q10 para devolver elasticidade, conforto e luminosidade natural desde a primeira aplicação, sem sensação oleosa.",
+      "descriptionEs": "Formulada con Aceite de Almendras Dulces, Urea y Enzima Q10 para devolver elasticidad, confort y luminosidad natural desde la primera aplicación, sin sensación grasa.",
+      "benefitsPt": [
+        "Hidrata profundamente",
+        "Suaviza e nutre",
+        "Fortalece a barreira da pele"
+      ],
+      "benefitsEs": [
+        "Hidrata profundamente",
+        "Suaviza y nutre",
+        "Fortalece la barrera de la piel"
+      ],
+      "image": "/images/crema-facial-hero.jpg",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/images/crema-facial-hero.jpg",
+          "altPt": "Creme Facial",
+          "altEs": "Crema Facial"
+        },
+        {
+          "type": "image",
+          "src": "/images/crema-facial-lifestyle.jpg",
+          "altPt": "Aplicação Creme Facial Ecos",
+          "altEs": "Aplicación Crema Facial Ecos"
+        },
+        {
+          "type": "video",
+          "src": "/videos/ecos-1.mp4",
+          "poster": "/images/video-ecos1-poster.jpg",
+          "altPt": "Vídeo apresentação Creme Facial Ecos",
+          "altEs": "Vídeo presentación Crema Facial Ecos"
+        }
+      ],
+      "variants": [
+        {
+          "id": "creme-facial-1x",
+          "badgePt": "Experimente",
+          "badgeEs": "Prueba",
+          "titlePt": "1× Creme Facial 50 ml",
+          "titleEs": "1× Crema Facial 50 ml",
+          "subtitlePt": "Tratamento completo para ~2 meses",
+          "subtitleEs": "Tratamiento completo para ~2 meses",
+          "priceCents": 1800,
+          "compareAtCents": 0,
+          "freeShipping": false,
+          "featured": true,
+          "stripeName": "Ecos Creme Facial 50 ml (Pele Normal a Seca)",
+          "stripeDescription": "Óleo de Amêndoas Doces, Ureia e Coenzima Q10 — 50 ml"
+        }
+      ]
+    },
+    {
+      "id": "manteiga-corporal",
+      "active": true,
+      "featured": false,
+      "status": "coming_soon",
+      "categoryPt": "Corpo",
+      "categoryEs": "Cuerpo",
+      "pillPt": "Baunilha & Coco · 180 ml",
+      "pillEs": "Vainilla & Coco · 180 ml",
+      "namePt": "Manteiga Corporal 180 ml",
+      "nameEs": "Manteca Corporal 180 ml",
+      "taglinePt": "Hidratação intensa com aroma de Baunilha e Coco",
+      "taglineEs": "Hidratación intensa con aroma de Vainilla y Coco",
+      "descriptionPt": "Hidratação intensa com aroma de Baunilha e Coco, ideal para proteger a pele contra o ressecamento no inverno.",
+      "descriptionEs": "Hidratación intensa con aroma de Vainilla y Coco, ideal para cuidar la piel contra la sequedad en invierno.",
+      "benefitsPt": [
+        "Nutrição intensa",
+        "Aroma Baunilha & Coco",
+        "Pele macia e protegida"
+      ],
+      "benefitsEs": [
+        "Nutrición intensa",
+        "Aroma Vainilla & Coco",
+        "Piel suave y protegida"
+      ],
+      "image": "/images/manteiga-corporal.jpg",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/images/manteiga-corporal.jpg",
+          "altPt": "Manteiga Corporal Ecos Baunilha e Coco 180 ml",
+          "altEs": "Manteca Corporal Ecos Vainilla y Coco 180 ml"
+        }
+      ],
+      "variants": [
+        {
+          "id": "manteiga-corporal-1x",
+          "badgePt": "Brevemente",
+          "badgeEs": "Próximamente",
+          "titlePt": "1× Manteiga Corporal 180 ml",
+          "titleEs": "1× Manteca Corporal 180 ml",
+          "subtitlePt": "Frasco 180 ml · Baunilha e Coco",
+          "subtitleEs": "Envase 180 ml · Vainilla y Coco",
+          "priceCents": 2290,
+          "compareAtCents": 0,
+          "freeShipping": false,
+          "featured": true,
+          "stripeName": "Ecos Manteiga Corporal 180 ml (Baunilha & Coco)",
+          "stripeDescription": "Hidratação intensa com aroma de Baunilha e Coco — 180 ml"
+        }
+      ]
+    },
+    {
+      "id": "serum-facial",
+      "active": true,
+      "featured": false,
+      "status": "available",
+      "categoryPt": "Rosto",
+      "categoryEs": "Rostro",
+      "pillPt": "Para todos os tipos de pele · 30 ml",
+      "pillEs": "Para todo tipo de piel · 30 ml",
+      "namePt": "Sérum Facial Iluminador e Restaurador",
+      "nameEs": "Sérum Facial Iluminador y Restaurador",
+      "taglinePt": "Pele mais radiante, suave e saudável",
+      "taglineEs": "Piel más radiante, suave y saludable",
+      "descriptionPt": "Sérum facial iluminador e restaurador com liposomas de Vitamina A, Vitamina C e Ácido Hialurónico. Para todos os tipos de pele. Deixa a sua pele mais radiante, suave e saudável. 30 ml.",
+      "descriptionEs": "Sérum facial iluminador y restaurador con liposomas de Vitamina A, Vitamina C y Ácido Hialurónico. Para todo tipo de piel. Deja tu piel más radiante, suave y saludable. 30 ml.",
+      "benefitsPt": [
+        "Proporciona luminosidade natural",
+        "Hidrata profundamente",
+        "Melhora a textura da pele"
+      ],
+      "benefitsEs": [
+        "Aporta luminosidad natural",
+        "Hidrata profundamente",
+        "Mejora la textura de la piel"
+      ],
+      "image": "/images/serum-facial.png",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/images/serum-facial.png",
+          "altPt": "Sérum Facial Iluminador e Restaurador",
+          "altEs": "Sérum Facial Iluminador y Restaurador"
+        }
+      ],
+      "variants": [
+        {
+          "id": "serum-facial-1x",
+          "badgePt": "Mais popular",
+          "badgeEs": "Más popular",
+          "titlePt": "1× Sérum Facial 30 ml",
+          "titleEs": "1× Sérum Facial 30 ml",
+          "subtitlePt": "Frasco de 30 ml",
+          "subtitleEs": "Frasco de 30 ml",
+          "priceCents": 1500,
+          "compareAtCents": 0,
+          "freeShipping": false,
+          "featured": true,
+          "stripeName": "Sérum Facial Iluminador y Restaurador 30 ml",
+          "stripeDescription": "Sérum Facial Iluminador y Restaurador 30 ml"
+        }
+      ]
+    }
+  ]
+}

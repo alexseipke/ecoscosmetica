@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encomenda Confirmada — Ecos Cosmética Ecológica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="status-wrap">
+    <div class="status-card">
+      <img src="/images/ecos-logo.png" alt="Ecos Cosmética Ecológica" style="height: 52px; margin: 0 auto 14px;" />
+      <span class="pill pill-eco">Pagamento confirmado</span>
+      <h1 class="serif">Obrigada pela sua encomenda!</h1>
+      <p id="statusSubtitle" style="color: var(--text-muted);">Estamos a preparar o seu pedido Ecos Cosmética Ecológica.</p>
+
+      <div class="order-summary-box" id="orderSummary">A carregar detalhes da encomenda...</div>
+
+      <p style="font-size: 0.86rem; color: var(--text-muted);">
+        Receberá a confirmação por email. Se precisar de apoio, escreva para <a href="mailto:ola@ecoscosmetica.com" style="color: var(--burgundy); font-weight: 700;">ola@ecoscosmetica.com</a>.
+      </p>
+      <a href="/" class="btn btn-primary btn-small" style="margin-top: 10px;">Voltar à loja</a>
+    </div>
+  </main>
+
+  <script>
+    (async () => {
+      const box = document.getElementById("orderSummary");
+      const params = new URLSearchParams(window.location.search);
+      const sessionId = params.get("session_id");
+      if (!sessionId) {
+        box.textContent = "Encomenda registada com sucesso.";
+        return;
+      }
+      try {
+        const res = await fetch("/api/order-status?session_id=" + encodeURIComponent(sessionId));
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Não foi possível obter os detalhes.");
+        const total = (data.amountTotalCents / 100).toFixed(2).replace(".", ",") + " €";
+        const itemsHtml = (data.items || [])
+          .map((i) => `<li>${i.quantity}× ${i.description}</li>`)
+          .join("");
+        box.innerHTML = `
+          <div><strong>Cliente:</strong> ${data.customerName || "—"}</div>
+          <div><strong>Email:</strong> ${data.customerEmail || "—"}</div>
+          ${data.nif ? `<div><strong>NIF:</strong> ${data.nif}</div>` : ""}
+          <div><strong>Total pago:</strong> ${total}</div>
+          <ul style="margin: 10px 0 0 18px; padding: 0;">${itemsHtml}</ul>
+        `;
+      } catch (err) {
+        box.textContent = "O seu pagamento foi recebido. Caso tenha dúvidas, contacte ola@ecoscosmetica.com.";
+      }
+    })();
+  </script>
+</body>
+</html>

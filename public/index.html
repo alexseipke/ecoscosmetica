@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecos Cosmética Ecológica — Cuidado Facial e Corporal | Portugal</title>
+  <meta name="description" content="Beleza Natural com Ciência Ecológica. Cuidado facial e corporal Ecos com envio rápido em Portugal. Pagamento seguro com MB WAY e Cartão." />
+  <link rel="icon" href="/images/ecos-logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+</head>
+<body>
+  <div class="topbar">
+    <span data-i18n="topbar">Envio expresso 24–48h em Portugal · Portes grátis acima de 45 € · Pagamento seguro via Stripe</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Ecos Cosmética Ecológica">
+        <img src="/images/ecos-logo.png" alt="Ecos Cosmética Ecológica" />
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#catalogo" data-i18n="nav_catalog">Produtos</a>
+        <a href="#comprar" data-i18n="nav_benefits">Destaque</a>
+        <a href="#video" data-i18n="nav_video">Em ação</a>
+        <a href="#ingredientes" data-i18n="nav_ingredients">Ingredientes</a>
+        <a href="#ritual" data-i18n="nav_ritual">Ritual</a>
+        <a href="#faq" data-i18n="nav_faq">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <button type="button" class="cart-trigger" id="cartToggleBtn" aria-label="Abrir carrinho">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></svg>
+          <span class="cart-count" id="cartBadge">0</span>
+        </button>
+        <a href="#catalogo" class="btn btn-primary btn-small header-cta" data-i18n="nav_catalog">Produtos</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO / PRODUCT DETAIL SHOWCASE -->
+    <section class="hero" id="comprar">
+      <div class="container hero-grid">
+        <div class="hero-gallery">
+          <div class="gallery-main" id="galleryMain">
+            <img id="mainProductImg" src="/images/crema-facial-hero.jpg" alt="Ecos Cosmética Ecológica" />
+            <video id="mainProductVideo" controls playsinline preload="metadata" poster="/images/video-ecos1-poster.jpg">
+              <source src="/videos/ecos-1.mp4" type="video/mp4" />
+            </video>
+            <div class="gallery-badge">
+              <span class="leaf-dot" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/></svg>
+              </span>
+              <span data-i18n="badge_science">Beleza Natural com Ciência Ecológica</span>
+            </div>
+          </div>
+
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+        </div>
+
+        <div class="hero-content" id="beneficios">
+          <div class="hero-top-pills">
+            <span class="pill" id="heroPill">Pele normal a seca · 50 ml</span>
+            <span class="pill-cat" id="heroCat" hidden>Rosto</span>
+          </div>
+          <h1 class="hero-title serif" id="heroTitle">Creme Facial</h1>
+          <p class="hero-tagline" id="heroTagline">Nutrição e cuidado diário para a sua pele</p>
+          <p class="hero-desc" id="heroDesc">
+            Formulado com Óleo de Amêndoas Doces, Ureia e Coenzima Q10 para devolver elasticidade, conforto e luminosidade natural desde a primeira aplicação, sem sensação oleosa.
+          </p>
+
+          <div class="key-benefits" id="heroBenefits"></div>
+
+          <div id="heroPurchaseBox">
+            <div class="offers-label">
+              <span data-i18n="choose_pack">Escolha a sua opção</span>
+              <span id="shippingBadge"></span>
+            </div>
+
+            <div class="offers-list" id="offersList" role="radiogroup" aria-label="Opções de compra"></div>
+
+            <div class="buy-row">
+              <div class="qty-box" aria-label="Quantidade">
+                <button type="button" class="qty-btn" id="qtyMinus" aria-label="Diminuir quantidade">−</button>
+                <span class="qty-value" id="qtyValue">1</span>
+                <button type="button" class="qty-btn" id="qtyPlus" aria-label="Aumentar quantidade">+</button>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-buy" id="addToCartBtn">
+                <span id="addToCartLabel" data-i18n="add_to_cart">Adicionar ao carrinho</span>
+                <span id="checkoutTotal"></span>
+              </button>
+            </div>
+
+            <button type="button" class="btn btn-outline btn-instant-buy" id="checkoutBtn">
+              <span id="checkoutBtnLabel" data-i18n="buy_cta">Comprar agora</span>
+            </button>
+          </div>
+
+          <div id="heroSoonBox" class="hero-soon-box" hidden>
+            <span class="tag-soon" data-i18n="catalog_soon_tag">Brevemente</span>
+            <p id="heroSoonNote"></p>
+            <a id="heroSoonCta" href="mailto:ola@ecoscosmetica.com" class="btn btn-primary btn-buy" data-i18n="catalog_soon_cta">Avise-me no lançamento</a>
+          </div>
+
+          <div class="checkout-error" id="checkoutError" role="alert"></div>
+
+          <div class="shipping-note">
+            <span data-i18n="delivery_pt">Entrega em 24–48h úteis em Portugal</span>
+            <strong data-i18n="nif_note">Campo NIF disponível no checkout</strong>
+          </div>
+
+          <div class="payment-strip" aria-label="Métodos de pagamento">
+            <span class="pay-pill mbway">MB WAY</span>
+            <span class="pay-pill">Visa</span>
+            <span class="pay-pill">Mastercard</span>
+            <span class="pay-pill">Apple Pay</span>
+            <span class="pay-pill">Google Pay</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE QUOTE + TRUST -->
+    <section class="signature-band">
+      <div class="container">
+        <p class="signature-quote script" data-i18n="signature_quote">Pele suave, saudável e luminosa</p>
+        <div class="trust-grid">
+          <div class="trust-item">
+            <strong data-i18n="trust_1_t">Ciência Ecológica</strong>
+            <span data-i18n="trust_1_s">Ativos selecionados de alta tolerância</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_2_t">Textura Seda</strong>
+            <span data-i18n="trust_2_s">Absorção rápida para uso de dia e noite</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_3_t">Envio em Portugal</strong>
+            <span data-i18n="trust_3_s">Expedição rápida com seguimento</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_4_t">Checkout Encriptado</strong>
+            <span data-i18n="trust_4_s">Pagamentos processados via Stripe</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MULTI-PRODUCT CATALOG -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill pill-eco" data-i18n="catalog_pill">Coleção Ecos</span>
+          <h2 class="serif" data-i18n="catalog_title">Os nossos produtos de cuidado ecológico</h2>
+          <p data-i18n="catalog_sub">Combine os seus essenciais Ecos no carrinho. Portes grátis acima de 45 € ou nos packs selecionados.</p>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- VIDEO SHOWCASE (16:9) -->
+    <section class="section" id="video">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill" data-i18n="vid_pill">Experiência real</span>
+          <h2 class="serif" data-i18n="vid_title">Descubra a textura e o toque sedoso</h2>
+          <p data-i18n="vid_sub">O frasco airless preserva cada gota de frescura e permite uma aplicação rápida, leve e sem resíduos oleosos.</p>
+        </div>
+        <div class="video-showcase">
+          <video controls playsinline preload="metadata" poster="/images/video-chicas-poster.jpg">
+            <source src="/videos/chicas-ecos.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGREDIENTS -->
+    <section class="section" id="ingredientes">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill pill-eco" data-i18n="ing_pill">Fórmula limpa e eficaz</span>
+          <h2 class="serif" data-i18n="ing_title">Três ativos essenciais em sinergia</h2>
+          <p data-i18n="ing_sub">Cada ingrediente do Creme Facial Ecos foi escolhido para hidratar em profundidade e proteger a pele normal a seca contra a desidratação diária.</p>
+        </div>
+
+        <div class="ingredients-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c4 3 6.5 7 6.5 11a6.5 6.5 0 0 1-13 0C5.5 10 8 6 12 3z"/></svg>
+            </div>
+            <h3 class="serif" data-i18n="ing_1_t">Óleo de Amêndoas Doces</h3>
+            <p data-i18n="ing_1_d">Rico em ácidos gordos essenciais e vitamina E. Acalma, nutre e devolve suavidade imediata sem obstruir os poros.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="7"/><path d="M12 8v8M8 12h8"/></svg>
+            </div>
+            <h3 class="serif" data-i18n="ing_2_t">Ureia Hidratante</h3>
+            <p data-i18n="ing_2_d">Humectante dermatológico que retém a água nas camadas da epiderme, aliviando o repuxamento e reforçando a barreira cutânea.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l2.6 5.3L20.5 9l-4.2 4.1 1 5.9L12 16.2 6.7 19l1-5.9L3.5 9l5.9-.7L12 3z"/></svg>
+            </div>
+            <h3 class="serif" data-i18n="ing_3_t">Coenzima Q10</h3>
+            <p data-i18n="ing_3_d">Antioxidante celular que ajuda a combater o stress oxidativo, promovendo uma aparência mais firme, descansada e luminosa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RITUAL + VERTICAL VIDEO (9:16) -->
+    <section class="section" id="ritual">
+      <div class="container ritual-grid">
+        <div class="ritual-video">
+          <video controls playsinline preload="metadata" poster="/images/video-ecos1-poster.jpg">
+            <source src="/videos/ecos-1.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <span class="pill" data-i18n="ritual_pill">Rotina simples de 2 minutos</span>
+          <h2 class="serif" style="color: var(--burgundy); font-size: clamp(1.85rem, 3vw, 2.4rem); margin: 14px 0 10px;" data-i18n="ritual_title">Como aplicar para resultados visíveis</h2>
+          <p style="color: var(--text-muted); margin: 0;" data-i18n="ritual_sub">O frasco airless de 50 ml preserva a fórmula fresca e doseia a quantidade exata sem desperdício.</p>
+
+          <div class="steps-list">
+            <div class="step-row">
+              <div class="step-num">1</div>
+              <div>
+                <h4 data-i18n="step_1_t">Pele limpa e seca</h4>
+                <p data-i18n="step_1_d">De manhã e à noite, limpe suavemente o rosto e o pescoço para preparar a pele para receber os ativos.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">2</div>
+              <div>
+                <h4 data-i18n="step_2_t">1 a 2 pressões do Creme Facial</h4>
+                <p data-i18n="step_2_d">Espalhe com movimentos ascendentes do centro do rosto para fora até total absorção.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">3</div>
+              <div>
+                <h4 data-i18n="step_3_t">Conforto durante todo o dia</h4>
+                <p data-i18n="step_3_d">A textura leve prepara perfeitamente a pele para o protetor solar ou maquilhagem.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#catalogo" class="btn btn-primary btn-small" style="margin-top: 24px;" data-i18n="nav_catalog">Produtos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill" data-i18n="faq_pill">Perguntas frequentes</span>
+          <h2 class="serif" data-i18n="faq_title">Tudo o que precisa saber antes de encomendar</h2>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 class="serif" style="font-size: 1.25rem; text-transform: none; letter-spacing: 0;">Ecos — Cosmética Ecológica</h4>
+          <p data-i18n="footer_about">Beleza Natural com Ciência Ecológica. Cuidado facial e corporal pensado para peles reais, com envio rápido em Portugal.</p>
+          <p>Email: <a id="footerEmail" href="mailto:ola@ecoscosmetica.com">ola@ecoscosmetica.com</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_links_t">Informação</h4>
+          <ul>
+            <li><a href="#catalogo" data-i18n="nav_catalog">Produtos</a></li>
+            <li><a href="#comprar" data-i18n="nav_benefits">Destaque</a></li>
+            <li><a href="#video" data-i18n="nav_video">Em ação</a></li>
+            <li><a href="#ingredientes" data-i18n="nav_ingredients">Ingredientes</a></li>
+            <li><a href="/legal#termos" data-i18n="footer_terms">Termos e Condições</a></li>
+            <li><a href="/legal#privacidade" data-i18n="footer_privacy">Política de Privacidade e RGPD</a></li>
+            <li><a href="/legal#devolucoes" data-i18n="footer_returns">Envios e Devoluções</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_pt_t">Apoio ao Consumidor (PT)</h4>
+          <p data-i18n="footer_ral">Em caso de litígio de consumo, o consumidor pode recorrer a uma Entidade de Resolução Alternativa de Litígios (RAL) disponível em consumidor.gov.pt.</p>
+          <a class="livro-badge" href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg>
+            <span>Livro de Reclamações Eletrónico</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> Ecos Cosmética Ecológica · ecoscosmetica.com</span>
+        <span data-i18n="footer_secure">Pagamentos encriptados via Stripe · Portugal</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-over Cart Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras" hidden>
+    <div class="cart-head">
+      <h3 class="serif" data-i18n="cart_title">O seu carrinho</h3>
+      <button type="button" class="cart-close" id="cartCloseBtn" aria-label="Fechar carrinho">✕</button>
+    </div>
+
+    <div class="cart-ship-bar" id="cartShipBar"></div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span data-i18n="cart_subtotal">Subtotal</span>
+        <strong id="cartSubtotal">0,00 €</strong>
+      </div>
+      <div class="cart-summary-row">
+        <span data-i18n="cart_shipping">Envio</span>
+        <strong id="cartShipping">0,00 €</strong>
+      </div>
+      <div class="cart-summary-row cart-summary-total">
+        <span data-i18n="cart_total">Total estimado</span>
+        <strong id="cartTotal">0,00 €</strong>
+      </div>
+      <div class="checkout-error" id="cartError" role="alert"></div>
+      <button type="button" class="btn btn-primary btn-buy" id="cartCheckoutBtn" data-i18n="cart_checkout">Finalizar Compra Segura</button>
+    </div>
+  </aside>
+
+  <!-- Toast notification -->
+  <div class="store-toast" id="storeToast" role="status" aria-live="polite"></div>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky">
+    <div class="mobile-sticky-info">
+      <strong id="stickyTitle">Creme Facial 50 ml</strong>
+      <span id="stickyPrice">24,90 €</span>
+    </div>
+    <button type="button" class="btn btn-primary btn-small" id="stickyBuyBtn" data-i18n="add_to_cart">Adicionar ao carrinho</button>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
